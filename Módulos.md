@@ -1,5 +1,5 @@
 # Módulos
-En esta página se explica qué es y cómo funcioanan y se elabora un módulo para MEE.
+En esta página se explica qué es y cómo funcionan y se elabora un módulo para MEE.
 
 > **Aviso:** Los módulos están pensados para gente que ya tiene un nivel
 intermedio o superior en programación y en C++, por lo que no es recomendado
