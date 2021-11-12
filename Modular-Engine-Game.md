@@ -1,1 +1,3 @@
 En progreso...
+
+> El pipeline de creación de juegos sigue verde y con constantes cambios por lo que este artículo permanecerá vacío hasta que se realicen los cambios pendientes al pipeline.
