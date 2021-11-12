@@ -1,3 +1,8 @@
+> Antes de empezar: La creación de módulos es un tema más avanzado por lo que es importante que tengas un buen nivel en programación con C++. 
+
+> Los Módulos utilizan mucho el concepto de interfaces por lo que te recomiendo repazar el concepto si no lo tienes claro.
+
+
 # Módulos
 En esta página se explica qué es y cómo funcionan y se elabora un módulo para MEE.
 
