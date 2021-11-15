@@ -49,5 +49,8 @@ Una vez termine tienes tu proyecto listo para usarse y compilarse.
 por lo que es necesario que una vez compiles todos los proyectos corras los scripts -copy_dependencies.bat -copy_module_infoyaml.bat -copy_assets_to_directory.bat
 No hacerlo te causará errores al correr el proyecto.
 
+> Nota: Si estas usando visual studio es importante que cambies el proyecto de el directorio de trabajo del proyecto EngineTest a $(OutDir), de lo no hacerlo el proyecto no podrá encontrar la carpeta de plugins.
+>> Para cambiarlo puedes dar click derecho sobre el proyecto y entrar a propiedades después en propiedades de configuración -> Avanzado -> Directorio de trabajo.
+
 ## Misión cumplida
 Listo tienes MEE listo para ser usado.
