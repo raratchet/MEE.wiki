@@ -52,5 +52,7 @@ No hacerlo te causará errores al correr el proyecto.
 > Nota: Si estas usando visual studio es importante que cambies el proyecto de el directorio de trabajo del proyecto EngineTest a $(OutDir), de lo no hacerlo el proyecto no podrá encontrar la carpeta de plugins.
 >> Para cambiarlo puedes dar click derecho sobre el proyecto y entrar a propiedades después en propiedades de configuración -> Avanzado -> Directorio de trabajo.
 
+> Si no te corré el proyecto desde visual studio revisa que el proyecto de inicio sea EngineTest.
+
 ## Misión cumplida
 Listo tienes MEE listo para ser usado.
