@@ -8,13 +8,13 @@ El flujo general del motor consta de 4 fases:
 - Main Loop: Tiene que ver más con el ciclo principal del juego y ocurre tantas veces por segundo como esté establecido en el TimeManager. Se divide en dos elementos: __-Update__ donde cada iteración se actualizan la escena activa con todos sus Updatable Component __-Draw__ donde se dibuja la escena activa con todos Drawable Elements.  
 - Destrucción: Es la fase donde destruyen y desconectan todos los módulos y se limpia la memoria en caso de ser  necesario. Se llama cuando el Main Loop termina.
 
-**Diagrama**
+![](http://meedocs.raratchet.me/Diagramas/MEG_FLUJO.PNG)
 
 ## Flujo para MEG.
 
 Modular Engine Game en su base comparte el mismo flujo pues utiliza al MEE para correr un juego. MEG simplifica el uso de MEE a través de la inclusión de una clase fachada llamada Game. Dicha clase proporciona los métodos necesarios para interactuar con MEE sin tener que preocuparse de elementos como apuntadores. Dicho lo anterior el pipeline de MEE queda oculto para MEG y solo  puede  añadir elementos a través de los Behaviours que posea en cada escena.
 
-**Diagrama** 
+
 
 ## Flujo para Plugins.
 
