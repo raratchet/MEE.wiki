@@ -1,0 +1,3 @@
+Los manejadores de ventanas son una clase, que controla el API que se utiliza para crear una ventana para el motor. Por defecto MEE incluye una clase base abstracta [WindowHandler](http://meedocs.raratchet.me/class_m_e_e_1_1_window_handler.html), y dos clases concretas que implementan las APIs de SDL2 y GLFW. Por defecto se incluyen estas dos APIs porque suelen ser muy usadas en el ámbito de la programación de videojuegos, además de que son librerías con un gran soporte y amplia compatibilidad con otros aspectos.
+
+MEE utiliza SDL2 por defecto, esto se puede cambiar con los métodos que proporciona MEE en sus interfaces hacia los módulos, o desde el archivo de configuración del motor *pendiente.
